@@ -229,6 +229,20 @@ body {
   display: inline-block;
 }
 
+.branding-slogan {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-weight: 700;
+  color: var(--green-dark);
+  margin-top: var(--spacing-sm);
+  text-align: center;
+  letter-spacing: -0.01em;
+  background: linear-gradient(135deg, var(--green-dark), var(--green-primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
 @keyframes wiggle {
   0%,
   100% {
@@ -324,6 +338,77 @@ body {
   );
 }
 
+.donation-card {
+  background: linear-gradient(
+    135deg,
+    var(--off-white) 0%,
+    rgba(122, 155, 118, 0.15) 100%
+  );
+}
+
+.donation-icon {
+  color: var(--brown-soil);
+  background: rgba(139, 111, 71, 0.15);
+}
+
+.donation-card .card-title {
+  color: var(--brown-soil);
+}
+
+/* Language Toggle Button - Top Left */
+.language-toggle-button {
+  position: fixed;
+  top: var(--spacing-md);
+  left: var(--spacing-md);
+  z-index: 1000;
+  background: var(--off-white);
+  border: 2px solid var(--green-primary);
+  border-radius: 50px;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  cursor: pointer;
+  box-shadow: var(--shadow-soft);
+  transition: all 0.3s ease;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  color: var(--green-dark);
+  font-size: 0.9rem;
+}
+
+.language-toggle-button:hover {
+  transform: scale(1.05);
+  box-shadow: var(--shadow-lift);
+  background: rgba(149, 201, 137, 0.1);
+}
+
+.language-toggle-button:focus {
+  outline: 2px solid var(--green-primary);
+  outline-offset: 2px;
+}
+
+.language-toggle-button:active {
+  transform: scale(0.98);
+}
+
+.lang-icon {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+}
+
+.lang-text {
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+/* RTL support for language button */
+html[dir="rtl"] .language-toggle-button {
+  left: auto;
+  right: var(--spacing-md);
+}
+
 .card-content {
   position: relative;
   z-index: 1;
@@ -393,6 +478,165 @@ body {
 .link-card:hover .card-accent {
   transform: scale(1.2) rotate(15deg);
   opacity: 0.25;
+}
+
+/* Story Section */
+.story-section {
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: var(--spacing-xl);
+  animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+.story-content {
+  background: var(--off-white);
+  border-radius: 25px;
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-soft);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.story-title {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: var(--green-dark);
+  text-align: center;
+  margin-bottom: var(--spacing-md);
+  background: linear-gradient(135deg, var(--green-dark), var(--green-primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.story-text {
+  color: var(--brown-earth);
+  line-height: 1.8;
+}
+
+.story-paragraph {
+  font-size: clamp(1rem, 2vw, 1.1rem);
+  margin-bottom: var(--spacing-md);
+  text-align: justify;
+}
+
+.story-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+/* Bank Card Section */
+.bank-card-section {
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: var(--spacing-xl);
+  animation: fadeInUp 0.8s ease-out 0.7s both;
+}
+
+.bank-card-container {
+  background: var(--off-white);
+  border-radius: 25px;
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-soft);
+  border: 2px solid transparent;
+}
+
+.bank-card-title {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: var(--green-dark);
+  text-align: center;
+  margin-bottom: var(--spacing-md);
+  background: linear-gradient(135deg, var(--green-dark), var(--green-primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bank-card-display {
+  background: linear-gradient(135deg, var(--green-dark), var(--green-primary));
+  border-radius: 20px;
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+  box-shadow: var(--shadow-soft);
+  color: var(--off-white);
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bank-card-content {
+  width: 100%;
+}
+
+.bank-card-field {
+  margin-bottom: var(--spacing-md);
+}
+
+.bank-card-field:last-child {
+  margin-bottom: 0;
+}
+
+.bank-card-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.bank-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  opacity: 0.9;
+  display: block;
+  margin-bottom: var(--spacing-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.bank-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-family: "Courier New", monospace;
+  letter-spacing: 0.1em;
+  word-break: break-all;
+}
+
+.copy-button {
+  width: 100%;
+  background: var(--green-primary);
+  color: var(--off-white);
+  border: none;
+  border-radius: 15px;
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  transition: all 0.3s ease;
+  font-family: var(--font-primary);
+  box-shadow: var(--shadow-soft);
+}
+
+.copy-button:hover {
+  background: var(--green-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lift);
+}
+
+.copy-button:active {
+  transform: translateY(0);
+}
+
+.copy-icon {
+  font-size: 1.2rem;
+}
+
+.copy-text {
+  font-weight: 600;
 }
 
 /* Footer */
@@ -532,6 +776,57 @@ body {
   .card-accent {
     font-size: 2rem;
   }
+
+  .story-section,
+  .bank-card-section {
+    margin-bottom: var(--spacing-md);
+  }
+
+  .story-content,
+  .bank-card-container {
+    padding: var(--spacing-md);
+  }
+
+  .bank-card-row {
+    grid-template-columns: 1fr;
+  }
+
+  .bank-card-display {
+    min-height: 180px;
+    padding: var(--spacing-md);
+  }
+
+  .bank-value {
+    font-size: 1rem;
+  }
+
+  .language-toggle-button {
+    top: var(--spacing-sm);
+    left: var(--spacing-sm);
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  html[dir="rtl"] .language-toggle-button {
+    right: var(--spacing-sm);
+  }
+}
+
+/* RTL Support for Persian */
+html[dir="rtl"] .header,
+html[dir="rtl"] .tagline,
+html[dir="rtl"] .links-section,
+html[dir="rtl"] .footer {
+  direction: rtl;
+}
+
+html[dir="rtl"] .brand-name,
+html[dir="rtl"] .branding-slogan {
+  direction: rtl;
+}
+
+html[dir="rtl"] .card-content {
+  direction: rtl;
 }
 
 /* Print Styles */

@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply m-0 p-0 box-border;
+  }
+
+  body {
+    @apply font-nunito text-brown-soil min-h-screen overflow-x-hidden relative;
+    background: linear-gradient(
+      135deg,
+      theme('colors.warm-cream') 0%,
+      theme('colors.off-white') 50%,
+      theme('colors.beige-sand') 100%
+    );
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-br from-green-dark to-green-primary bg-clip-text text-transparent;
+  }
+}
+
