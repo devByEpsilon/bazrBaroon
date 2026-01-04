@@ -14,7 +14,6 @@ export interface Translations {
   storyTitle: string;
   storyPara1: string;
   storyPara2: string;
-  storyPara3: string;
   bankCardTitle: string;
   bankCardNumber: string;
   bankCardName: string;

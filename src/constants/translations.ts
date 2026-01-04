@@ -15,11 +15,10 @@ export const translations: TranslationsMap = {
     donateSub: "Support our mission",
     storyTitle: "Our Story",
     storyPara1:
-      "We are a passionate group of environmental enthusiasts dedicated to restoring nature one seed at a time. Our journey began with a simple vision: to reconnect people with the earth and create sustainable solutions for our planet's future.",
+      "Greetings to nature lovers and guardians of our land. A call for collaboration: the Green Revival Project of Iran’s southern islands (resilient seed dispersal). Do you believe that a small ball of soil and seeds can become the beginning of bringing life back to thirsty lands? We, environmentally conscious residents, with the goal of reviving the islands of Qeshm, Hengam, Hormuz, Larak, and other endangered regions of the country’s south, are starting a movement that has not yet been named. We have decided that this name will be chosen collectively, with your presence and participation; for now, we refer to it simply as the “movement.”",
+
     storyPara2:
-      "Through education, hands-on planting, and community engagement, we work together to bring back the green flow of life to our lands. Every seed planted is a step towards a healthier, more vibrant ecosystem.",
-    storyPara3:
-      "Join us as we learn, grow, and make a positive impact on the world around us. Together, we can create lasting change for generations to come.",
+      "What is our goal? To collect and produce seed balls made from native plant species that are resilient to drought and salinity, enabling decentralized and widespread planting across these islands and degraded regions.",
     bankCardTitle: "Bank Card for Donations",
     bankCardNumber: "Card Number",
     bankCardName: "Cardholder Name",
@@ -45,11 +44,10 @@ export const translations: TranslationsMap = {
     donateSub: "از ماموریت ما حمایت کنید",
     storyTitle: "داستان ما",
     storyPara1:
-      "ما گروهی پرشور از علاقه‌مندان به محیط زیست هستیم که متعهد به بازسازی طبیعت، یک دانه در یک زمان هستیم. سفر ما با یک دیدگاه ساده آغاز شد: اتصال مجدد مردم با زمین و ایجاد راه‌حل‌های پایدار برای آینده سیاره ما.",
+      "درود بر طبیعت‌دوستان و حامیان زادبوم. دعوت به همکاری: پروژهٔ احیای سبز جزایر جنوبی ایران (بذرافشانی مقاوم). آیا باور دارید که یک توپ کوچکِ خاک و بذر می‌تواند آغازی باشد برای بازگرداندن زندگی به زمین‌های تشنه؟ ما ساکنین دغدغه‌مند محیط‌زیست، با هدف باززنده‌سازی جزایر قشم، هنگام، هرمز، لارک و دیگر مناطق در معرض نابودی جنوب کشور، جریانی را آغاز می‌کنیم که هنوز نامی برای آن انتخاب نشده و تصمیم گرفته‌ایم این نام با حضور شما و به‌صورت جمعی انتخاب شود؛ فعلاً از واژهٔ «جریان» استفاده می‌کنیم.",
     storyPara2:
-      "از طریق آموزش، کاشت عملی و مشارکت جامعه، با هم برای بازگرداندن جریان سبز زندگی به سرزمین‌هایمان تلاش می‌کنیم. هر دانه کاشته شده گامی به سوی یک اکوسیستم سالم‌تر و پررونق‌تر است.",
-    storyPara3:
-      "به ما بپیوندید در یادگیری، رشد و ایجاد تأثیر مثبت بر دنیای اطرافمان. با هم می‌توانیم تغییر ماندگاری برای نسل‌های آینده ایجاد کنیم.",
+      "هدف ما چیست؟ جمع‌آوری و تولید «توپ‌های بذری» (Seed Balls) از گونه‌های گیاهی بومی، مقاوم به خشکی و شوری، برای کاشت غیرمتمرکز و گسترده در این جزایر و مناطق تخریب‌شده.",
+
     bankCardTitle: "کارت بانکی برای حمایت",
     bankCardNumber: "شماره کارت",
     bankCardName: "نام صاحب کارت",

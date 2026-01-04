@@ -1,19 +1,43 @@
-@tailwind base;
-@tailwind components;
+@import "tailwindcss/preflight";
+
+@theme {
+  --color-green-primary: #7a9b76;
+  --color-green-light: #8fb88f;
+  --color-green-dark: #6b8e6b;
+  --color-green-sprout: #95c989;
+  --color-brown-soil: #8b6f47;
+  --color-brown-earth: #a0845c;
+  --color-blue-sky: #7db4d3;
+  --color-blue-rain: #9ac8e3;
+  --color-beige-sand: #e8dcc6;
+  --color-off-white: #faf8f3;
+  --color-warm-cream: #f5f1e8;
+  --font-family-nunito: "Nunito", sans-serif;
+  --shadow-soft: 0 4px 20px rgba(107, 142, 107, 0.15);
+  --shadow-lift: 0 8px 30px rgba(107, 142, 107, 0.25);
+  --shadow-glow: 0 0 30px rgba(149, 201, 137, 0.4);
+}
+
 @tailwind utilities;
 
 @layer base {
   * {
-    @apply m-0 p-0 box-border;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
   }
 
   body {
-    @apply font-nunito text-brown-soil min-h-screen overflow-x-hidden relative;
+    font-family: var(--font-nunito), sans-serif;
+    color: var(--color-brown-soil);
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
     background: linear-gradient(
       135deg,
-      theme('colors.warm-cream') 0%,
-      theme('colors.off-white') 50%,
-      theme('colors.beige-sand') 100%
+      var(--color-warm-cream) 0%,
+      var(--color-off-white) 50%,
+      var(--color-beige-sand) 100%
     );
   }
 }
@@ -23,4 +47,3 @@
     @apply bg-gradient-to-br from-green-dark to-green-primary bg-clip-text text-transparent;
   }
 }
-

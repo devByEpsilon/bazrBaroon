@@ -4,8 +4,6 @@ import { LanguageToggle } from "./components/LanguageToggle";
 import { Header } from "./components/Header";
 import { Tagline } from "./components/Tagline";
 import { LinkCard } from "./components/LinkCard";
-import { StorySection } from "./components/StorySection";
-import { BankCard } from "./components/BankCard";
 import DonatePage from "./pages/DonatePage";
 import { Footer } from "./components/Footer";
 import { useLanguage } from "./hooks/useLanguage";
